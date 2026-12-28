@@ -11,8 +11,8 @@
   "license": "MIT",
   "description": "",
   "devDependencies": {
-    "@css-modules-kit/codegen": "^2.0.0",
-    "@css-modules-kit/eslint-plugin": "^2.0.0",
+    "@css-modules-kit/codegen": "^2.0.1",
+    "@css-modules-kit/eslint-plugin": "^2.0.1",
     "@eslint/css": "^0.14.1",
     "eslint": "^9.39.2",
     "typescript": "^5.9.3"
